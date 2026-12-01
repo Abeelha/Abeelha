@@ -91,24 +91,9 @@
 
 <div align="center"><img src="assets/hive-band.png" width="100%" alt=""/></div>
 
-<div align="center"><img src="assets/sec/04.svg" alt="§ 04 · ACTIVITY"/></div>
-
 <div align="center">
 
-<img src="https://github-readme-stats-rho-gold.vercel.app/api?username=abeelha&show_icons=true&hide_border=true&bg_color=050807&title_color=ffb300&text_color=39ff14&icon_color=ffb300" height="150" alt="stats"/>
-<img src="https://github-readme-stats-rho-gold.vercel.app/api/top-langs/?username=abeelha&layout=compact&hide_border=true&bg_color=050807&title_color=ffb300&text_color=39ff14" height="150" alt="top langs"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=abeelha&hide_border=true&background=050807&stroke=1f6b1f&ring=ffb300&fire=ffb300&currStreakNum=39ff14&sideNums=39ff14&currStreakLabel=ffb300&sideLabels=39ff14&dates=5a7a5a" height="150" alt="streak"/>
-
-</div>
-
-<div align="center"><img src="assets/hive-band.png" width="100%" alt=""/></div>
-
-<div align="center">
-
-<img src="assets/sec/05.svg" alt="§ 05 · FREQUENCIES · what's in my ears"/>
+<img src="assets/sec/04.svg" alt="§ 04 · FREQUENCIES · what's in my ears"/>
 
 <table><tr>
 <td align="center"><a href="https://music.youtube.com/playlist?list=PLvwLHgkB3k2HvjDlyNGkPk59j-7FIo2ou"><img src="assets/covers/01-odinochestvo.png" width="150" alt="одиночество"/><br/>одиночество</a></td>
