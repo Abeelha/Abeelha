@@ -91,9 +91,24 @@
 
 <div align="center"><img src="assets/hive-band.png" width="100%" alt=""/></div>
 
+<div align="center"><img src="assets/sec/04.svg" alt="§ 04 · ACTIVITY"/></div>
+
 <div align="center">
 
-<img src="assets/sec/04.svg" alt="§ 04 · FREQUENCIES · what's in my ears"/>
+<img src="https://raw.githubusercontent.com/Abeelha/Abeelha/stats/stats.svg" height="150" alt="stats"/>
+<img src="https://raw.githubusercontent.com/Abeelha/Abeelha/stats/langs.svg" height="150" alt="top langs"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Abeelha/Abeelha/stats/streak.svg" height="150" alt="streak"/>
+
+</div>
+
+<div align="center"><img src="assets/hive-band.png" width="100%" alt=""/></div>
+
+<div align="center">
+
+<img src="assets/sec/05.svg" alt="§ 05 · FREQUENCIES · what's in my ears"/>
 
 <table><tr>
 <td align="center"><a href="https://music.youtube.com/playlist?list=PLvwLHgkB3k2HvjDlyNGkPk59j-7FIo2ou"><img src="assets/covers/01-odinochestvo.png" width="150" alt="одиночество"/><br/>одиночество</a></td>
