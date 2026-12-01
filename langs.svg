@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="165" viewBox="0 0 350 165" font-family="&apos;JetBrains Mono&apos;,Consolas,ui-monospace,monospace" role="img" aria-label="Most Used Languages">
+<title>Most Used Languages</title>
+<rect x="0.5" y="0.5" width="349" height="164" rx="4.5" fill="#050807"/>
+<text x="25" y="33" font-size="17" font-weight="700" fill="#ffb300">Most Used Languages</text>
+<clipPath id="bar"><rect x="25" y="50" width="300" height="9" rx="4.5"/></clipPath>
+<g clip-path="url(#bar)"><rect x="25" y="50" width="300" height="9" fill="#1f6b1f"/>
+<rect x="25.00" y="50" width="188.25" height="9" fill="#7355dd"/>
+<rect x="213.25" y="50" width="52.25" height="9" fill="#000080"/>
+<rect x="265.50" y="50" width="26.74" height="9" fill="#3178c6"/>
+<rect x="292.24" y="50" width="15.22" height="9" fill="#3572A5"/>
+<rect x="307.46" y="50" width="9.34" height="9" fill="#f34b7d"/>
+<rect x="316.80" y="50" width="8.20" height="9" fill="#dea584"/>
+</g>
+<circle cx="30" cy="84" r="5" fill="#7355dd"/>
+<text x="41" y="88" font-size="11.5" fill="#39ff14">C# <tspan fill="#5a7a5a">62.75%</tspan></text>
+<circle cx="30" cy="109" r="5" fill="#000080"/>
+<text x="41" y="113" font-size="11.5" fill="#39ff14">Lua <tspan fill="#5a7a5a">17.42%</tspan></text>
+<circle cx="30" cy="134" r="5" fill="#3178c6"/>
+<text x="41" y="138" font-size="11.5" fill="#39ff14">TypeScript <tspan fill="#5a7a5a">8.91%</tspan></text>
+<circle cx="190" cy="84" r="5" fill="#3572A5"/>
+<text x="201" y="88" font-size="11.5" fill="#39ff14">Python <tspan fill="#5a7a5a">5.07%</tspan></text>
+<circle cx="190" cy="109" r="5" fill="#f34b7d"/>
+<text x="201" y="113" font-size="11.5" fill="#39ff14">C++ <tspan fill="#5a7a5a">3.11%</tspan></text>
+<circle cx="190" cy="134" r="5" fill="#dea584"/>
+<text x="201" y="138" font-size="11.5" fill="#39ff14">Rust <tspan fill="#5a7a5a">2.73%</tspan></text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="165" viewBox="0 0 450 165" font-family="&apos;JetBrains Mono&apos;,Consolas,ui-monospace,monospace" role="img" aria-label="Abeelha&apos;s GitHub Stats">
+<title>Abeelha&apos;s GitHub Stats</title>
+<rect x="0.5" y="0.5" width="449" height="164" rx="4.5" fill="#050807"/>
+<text x="25" y="33" font-size="17" font-weight="700" fill="#ffb300">Abeelha&apos;s GitHub Stats</text>
+<g transform="translate(25 46)" fill="none" stroke="#ffb300" stroke-width="1.4" stroke-linecap="round"><polygon points="8.00,1.10 9.82,6.09 15.13,6.28 10.95,9.56 12.41,14.67 8.00,11.70 3.59,14.67 5.05,9.56 0.87,6.28 6.18,6.09" fill="none" stroke-linejoin="round"/></g>
+<text x="48" y="58" font-size="13" fill="#39ff14">Total Stars Earned:</text>
+<text x="276" y="58" font-size="13" font-weight="700" fill="#39ff14">18</text>
+<g transform="translate(25 68)" fill="none" stroke="#ffb300" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M0.5 8H5M11 8H15.5"/></g>
+<text x="48" y="80" font-size="13" fill="#39ff14">Total Commits (2026):</text>
+<text x="276" y="80" font-size="13" font-weight="700" fill="#39ff14">3,576</text>
+<g transform="translate(25 90)" fill="none" stroke="#ffb300" stroke-width="1.4" stroke-linecap="round"><circle cx="4" cy="3.5" r="2"/><circle cx="4" cy="12.5" r="2"/><circle cx="12" cy="12.5" r="2"/><path d="M4 5.5V10.5M12 10.5V6.5Q12 3.5 9 3.5H7M8.5 1.8L7 3.5L8.5 5.2"/></g>
+<text x="48" y="102" font-size="13" fill="#39ff14">Total PRs:</text>
+<text x="276" y="102" font-size="13" font-weight="700" fill="#39ff14">52</text>
+<g transform="translate(25 112)" fill="none" stroke="#ffb300" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="6.5"/><circle cx="8" cy="8" r="1.2" fill="#ffb300"/></g>
+<text x="48" y="124" font-size="13" fill="#39ff14">Total Issues:</text>
+<text x="276" y="124" font-size="13" font-weight="700" fill="#39ff14">5</text>
+<g transform="translate(25 134)" fill="none" stroke="#ffb300" stroke-width="1.4" stroke-linecap="round"><path d="M3 2.5Q3 1 4.5 1H13.5V12H4.5Q3 12 3 13.5ZM3 13.5Q3 15 4.5 15H13.5V12M6 4H10"/></g>
+<text x="48" y="146" font-size="13" fill="#39ff14">Contributed to (last year):</text>
+<text x="276" y="146" font-size="13" font-weight="700" fill="#39ff14">11</text>
+<circle cx="380" cy="92" r="40" fill="none" stroke="#ffb300" stroke-opacity="0.2" stroke-width="6"/>
+<circle cx="380" cy="92" r="40" fill="none" stroke="#ffb300" stroke-width="6" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="137.15" transform="rotate(-90 380 92)"/>
+<text x="380" y="101" text-anchor="middle" font-size="26" font-weight="700" fill="#39ff14">B</text>
+</svg>
